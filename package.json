@@ -1,0 +1,26 @@
+{
+  "name": "build-a-chat-app",
+  "version": "1.0.0",
+  "description": "Servidor de chat en tiempo real para varios clientes con WebSockets",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  },
+  "keywords": [
+    "node",
+    "websocket",
+    "ws",
+    "chat",
+    "freecodecamp"
+  ],
+  "author": "MILLERMARRU",
+  "license": "MIT"
+}
